@@ -18,3 +18,14 @@ Aplicación de escritorio desarrollada en Python que permite generar códigos QR
 ```bash
 pip install qrcode pillow
 python main.py
+```
+
+---
+
+**👤 Autor**
+
+Proyecto desarrollado por Javier Frances
+
+GitHub: JaviFrances7
+
+LinkedIn: https://es.linkedin.com/in/javier-frances-sanz
